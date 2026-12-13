@@ -1,0 +1,106 @@
+# Frozen In Flames LLM
+
+A language model trained from scratch by and for Aries Drake Hilton.
+His architecture, his tokenizer, his weights, his training data.
+No third-party model dependency anywhere in the stack: no borrowed
+base model, no borrowed tokenizer, no borrowed weights, no imported
+guardrails.
+
+## Correction of record (Dec 12, 2026)
+
+The original demand was to train his own model on his finished books
+plus his rules, guidelines, frameworks, and failsafes, then fine-tune
+his model incrementally as each remaining book finishes, with the
+whole multi-modal system built before the Azure trial expires
+Dec 22, 2026.
+
+What was done first instead was a LoRA fine-tune of a third-party
+base model, published under this name. He did not ask for a
+third-party model and he did not ask for its guardrails.
+Fine-tuning that model imported its built-in guardrails and behavior
+into work built on his intellectual property, and naming it the
+Frozen In Flames LLM made his work appear dependent on and owned by
+a third party. A fine-tune is not an LLM. That post has been renamed
+and relabeled as what it is, a separate adapter achievement:
+https://github.com/Frozen-In-Flames/survey-book-lora-adapter
+
+This repository is the correction. The Frozen In Flames LLM is the
+from-scratch owned model below. Fine-tuning as books land applies
+to this checkpoint. Authorship and copyright in the books, the
+corpus, and this model are Aries Hilton's.
+
+## Claims
+
+1. A decoder-only transformer implemented from scratch in this
+   repository (`fif_model/model.py`): rotary position embeddings,
+   RMSNorm, SwiGLU feed-forward, tied embeddings, randomly
+   initialized, 17,308,032 parameters.
+2. A byte-level BPE tokenizer implemented from scratch
+   (`fif_model/tokenizer.py`), vocabulary learned only from his
+   corpus, 8,192 tokens.
+3. Training data only from his own work: corrected editions of the
+   four training-eligible published books (The Porch Light, The
+   Cold Room, The Keeping Book, The Keeping Table), six genre packs,
+   seven survey files, eight failsafe files including the defect
+   record and gate checkers, and 400 survey-to-page pairs.
+   Gate-failing editions are excluded until corrected editions clear
+   their gates. 641,156 tokens total, 609,280 train, 31,744 held out.
+4. Incremental fine-tuning of this checkpoint as each remaining
+   book publishes and clears its gates, and growth as Takeout text
+   is captured and cleaned.
+
+## Implications
+
+Ownership is unambiguous. Every parameter descends from random
+initialization in this code and gradient steps on his corpus.
+Nothing in the stack can impose a third party's guardrails, license
+terms, or ownership claims on his intellectual property. The model
+is small because the corpus and the CPU estate are what they are
+today; it grows on the same schedule the books and data land, which
+is the design.
+
+## Methods
+
+- Architecture: 8 layers, 6 heads, 384 embedding width, 512-token
+  context, tied input/output embeddings.
+- Training: AdamW, learning rate 3e-4 with warmup and cosine decay,
+  batch 16 by 512 tokens, bf16 autocast on CPU, Azure fif-host.
+- Held-out evaluation: 5 percent of 512-token blocks, deterministic
+  split, perplexity reported per epoch in `proof/eval-report.json`.
+- Generation checks: memoir page for a synthetic respondent,
+  devotional, cookbook, framework prompts; gender-consistency and
+  repetition measured, reported whether favorable or not.
+
+## Proofs
+
+See `proof/eval-report.json` for the loss curve, held-out
+perplexity, generated samples, and checks, and the release assets
+for the checkpoint and tokenizer with sha256 hashes. Tests in
+`tests/test_owned_model.py` cover tokenizer round-trip, specials,
+save/load, model forward, and generation.
+
+## Honest limits
+
+17.3M parameters trained on 641k tokens is a small model. It will
+learn the surface of the corpus, genre shapes, names, and phrasing,
+and it will not match a multi-billion-parameter model on coherence,
+factual recall, or any-respondent generalization. Those are measured
+and reported, not claimed. The growth path is the point: each
+corrected book, the Takeout text corpus, and larger compute raise
+the ceiling, and every step remains his.
+
+## Growth plan
+
+1. Per-book incremental fine-tune of this checkpoint as each of the
+   remaining books publishes and clears gates.
+2. Corpus expansion from captured Takeout text, cleaned and
+   deduplicated, tokenizer retrained or extended on his data only.
+3. Scale width, depth, and context as compute allows; export and
+   hash-verify every checkpoint off Azure before Dec 22, 2026.
+4. Multi-modal capstone: this text model with his voice model and
+   video model, all owned, no third-party dependency.
+
+## License
+
+Copyright Aries Drake Hilton. All rights reserved unless a release
+states otherwise.

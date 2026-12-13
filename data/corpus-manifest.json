@@ -1,0 +1,17 @@
+{
+  "documents": 425,
+  "chars": 2918077,
+  "tokens": 641156,
+  "vocab_size": 8192,
+  "sources_sample": [
+    "the-porch-light v0.1.0 manuscript",
+    "the-cold-room v0.2.1 manuscript",
+    "the-keeping-book v0.3.1 manuscript",
+    "the-keeping-table v0.4.0 manuscript",
+    "pack memoir v1.1.0",
+    "pack biography v1.0.0",
+    "pack family-history v1.0.0",
+    "pack cookbook v1.0.0"
+  ],
+  "corpus": "corrected editions only (4 eligible books) + genre packs + surveys + failsafes + 400 SFT pairs, dataset v1"
+}
