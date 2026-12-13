@@ -1,5 +1,6 @@
-"""Byte-level BPE tokenizer, implemented from scratch for the Frozen In
-Flames owned model. No third-party tokenizer, vocabulary, or merges:
+"""Own byte-level BPE tokenizer for the Frozen In Flames
+owned-architecture language model. No third-party tokenizer,
+vocabulary, or merges:
 the vocabulary is learned from Aries Hilton's own corpus only.
 """
 import json

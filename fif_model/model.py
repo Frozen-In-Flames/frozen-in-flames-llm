@@ -1,6 +1,6 @@
 """Frozen In Flames owned model architecture.
 
-A decoder-only transformer written from scratch for Aries Hilton.
+Owned decoder-only transformer architecture for Aries Hilton.
 No third-party architecture code, weights, or configuration is used:
 every parameter is randomly initialized here and trained only on his
 own corpus. Design choices (rotary position embeddings, RMSNorm,

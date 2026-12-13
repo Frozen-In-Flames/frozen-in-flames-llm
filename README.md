@@ -1,10 +1,22 @@
 # Frozen In Flames LLM
 
-A language model trained from scratch by and for Aries Drake Hilton.
-His architecture, his tokenizer, his weights, his training data.
+Owned-architecture language model by and for Aries Drake Hilton:
+his decoder-only transformer, his byte-level BPE tokenizer, his
+weights, trained only on his corpus.
 No third-party model dependency anywhere in the stack: no borrowed
 base model, no borrowed tokenizer, no borrowed weights, no imported
 guardrails.
+
+## Model card
+
+- Technical identity: owned-architecture decoder-only transformer
+  with an own byte-level BPE tokenizer.
+- Training basis: random initialization, then training only on
+  Aries Hilton's corpus.
+- Dependency basis: no third-party base model, tokenizer, weights,
+  configuration, or guardrails.
+- Scale: 17,308,032 parameters, 8,192-token vocabulary, 512-token
+  context.
 
 ## Correction of record (Dec 12, 2026)
 
@@ -25,17 +37,17 @@ and relabeled as what it is, a separate adapter achievement:
 https://github.com/Frozen-In-Flames/survey-book-lora-adapter
 
 This repository is the correction. The Frozen In Flames LLM is the
-from-scratch owned model below. Fine-tuning as books land applies
-to this checkpoint. Authorship and copyright in the books, the
+owned-architecture, own-tokenizer, corpus-trained model below.
+Fine-tuning as books land applies to this checkpoint. Authorship and copyright in the books, the
 corpus, and this model are Aries Hilton's.
 
 ## Claims
 
-1. A decoder-only transformer implemented from scratch in this
-   repository (`fif_model/model.py`): rotary position embeddings,
+1. A decoder-only transformer with owned architecture implemented
+   in this repository (`fif_model/model.py`): rotary position embeddings,
    RMSNorm, SwiGLU feed-forward, tied embeddings, randomly
    initialized, 17,308,032 parameters.
-2. A byte-level BPE tokenizer implemented from scratch
+2. An own byte-level BPE tokenizer implemented in this repository
    (`fif_model/tokenizer.py`), vocabulary learned only from his
    corpus, 8,192 tokens.
 3. Training data only from his own work: corrected editions of the

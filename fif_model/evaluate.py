@@ -1,6 +1,6 @@
 """Generate samples and run honest checks: held-out perplexity,
 gender-consistency of generated pages, continuity markers. A small
-from-scratch model is expected to be weak; the report says what it
+owned-architecture, corpus-trained model is expected to be weak; the report says what it
 measured, not what was hoped.
 """
 import json
