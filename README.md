@@ -104,3 +104,23 @@ the ceiling, and every step remains his.
 
 Copyright Aries Drake Hilton. All rights reserved unless a release
 states otherwise.
+
+## First checkpoint results (v0.1.0, Dec 12-13, 2026)
+
+Trained 10 epochs, 740 steps, 13,716 seconds on Azure fif-host CPU.
+Initial held-out val loss 9.0845. Per epoch val loss: 6.2691,
+5.1736, 4.5144, 4.1421, 3.8892, 3.7217, 3.5928, 3.5064, 3.4620,
+3.4178 (perplexity 30.5). Independent held-out re-evaluation:
+loss 3.4434, perplexity 31.29.
+
+Generated samples show corpus surface learned (porch, screen door,
+cast-iron skillet, genre framing) with weak coherence. Honest
+checks: memoir synthetic-respondent sample did not mention the
+supplied respondent facts and used 0 she/her against 2 he/him;
+any-respondent generalization is unproven at this size. Repeated
+4-gram rate 0.016. Full samples in proof/eval-report.json.
+
+Checkpoint sha256
+ee428bff38c2b79749e5f350349be0fdb74a86385648bd1f9048965bac306b77,
+exported off Azure and hash-verified locally. Tokenizer sha256
+8ae6b2c806eb4c8fe2d9e6c8fc9d8369de95e99fd7936b6bdcd19d73036f4761.

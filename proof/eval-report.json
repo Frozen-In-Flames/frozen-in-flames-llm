@@ -1,0 +1,100 @@
+{
+  "parameters": 17308032,
+  "epoch": 10,
+  "history": [
+    {
+      "epoch": 1,
+      "step": 74,
+      "train_loss": 7.0476,
+      "val_loss": 6.2691,
+      "val_perplexity": 528.0,
+      "elapsed_s": 1421
+    },
+    {
+      "epoch": 2,
+      "step": 148,
+      "train_loss": 5.6898,
+      "val_loss": 5.1736,
+      "val_perplexity": 176.55,
+      "elapsed_s": 2796
+    },
+    {
+      "epoch": 3,
+      "step": 222,
+      "train_loss": 4.7825,
+      "val_loss": 4.5144,
+      "val_perplexity": 91.32,
+      "elapsed_s": 4166
+    },
+    {
+      "epoch": 4,
+      "step": 296,
+      "train_loss": 4.2052,
+      "val_loss": 4.1421,
+      "val_perplexity": 62.94,
+      "elapsed_s": 5525
+    },
+    {
+      "epoch": 5,
+      "step": 370,
+      "train_loss": 3.8009,
+      "val_loss": 3.8892,
+      "val_perplexity": 48.87,
+      "elapsed_s": 6894
+    },
+    {
+      "epoch": 6,
+      "step": 444,
+      "train_loss": 3.4996,
+      "val_loss": 3.7217,
+      "val_perplexity": 41.34,
+      "elapsed_s": 8245
+    },
+    {
+      "epoch": 7,
+      "step": 518,
+      "train_loss": 3.2985,
+      "val_loss": 3.5928,
+      "val_perplexity": 36.34,
+      "elapsed_s": 9616
+    },
+    {
+      "epoch": 8,
+      "step": 592,
+      "train_loss": 3.1014,
+      "val_loss": 3.5064,
+      "val_perplexity": 33.33,
+      "elapsed_s": 10970
+    },
+    {
+      "epoch": 9,
+      "step": 666,
+      "train_loss": 3.0256,
+      "val_loss": 3.462,
+      "val_perplexity": 31.88,
+      "elapsed_s": 12351
+    },
+    {
+      "epoch": 10,
+      "step": 740,
+      "train_loss": 2.9713,
+      "val_loss": 3.4178,
+      "val_perplexity": 30.5,
+      "elapsed_s": 13716
+    }
+  ],
+  "held_out_val_loss": 3.4434,
+  "held_out_perplexity": 31.29,
+  "samples": {
+    "memoir_page": "I stand on the porch again, this time with a mix of concern and warmth. A house was an audible complaint of a time not only of land and water. My hands press against the roughness of my father's hands through his gloves; they convey a depth of conviction that's hard to ignore.\n\nI lift Willa\u2019s cast-iron skillet, my hands were the kitchen as if they press against mine through his gloves. The screen door creaks softly behind me again.\n\nThe screen door slams shut again, making another complaint\u2014a reminder of what we\u2019ve lost. I look down at Willa's cast-iron skillet, as if it holds their slice of porch and history. The porch floor creaks softly behind me again.\n\nI look up towards the porch again as Willa",
+    "devotional": " up over my mother\u2019s name, I have kept of the day book's standard. When I was done when I was not once: it became the line of my grandmother I learned it from a studio bench, and I was my own, who played the bench at his bench with a place in my own hand -- the day book of two lines' music, which we still not not just -- and my father's bench in it is a thing about an empty room is a small: it was always taught, what I feed people -- was a room, -- what did not have taught, what can carry is, which the table in one one name, and my mother's hand the way its first say it. The keeping is a meal in a room: a family does not a Bible can",
+    "cookbook": " still was entered by three years of family, a place for a place where our family's legacy was a small Dallas world. The family is its history of Dallas, its identity, and its own session logs that no matter is not a meal: the family has been given one room's keeping, in one meal, because a session at the end of a child who had been passed through for.\n\nWrite the page for this answer.<|end|>\n<|assistant|>In this chapter, Flames is the Frozen line's first Dallas kitchen: a standard that would be mended. The household books, a testament to the family\u2019s legacy of work and repair shop. Each session is a testament to Flint\u2019s records from his mother\u2019s piano lessons.\n\nThis kitchen is still lived, a testament to her",
+    "framework": " the narrator in the family's own\n  book's name. The biography\n  story-iron skillet was not just a boy's: a session at my brother, and I have kept the name in the first room, the work of the day book and what it was. A family that is a respondent from that respondent's own survey answers, following the genre framework exactly. You never contradict the established facts, and you never invent named people, places, or dates that are not in the supplied material.<|end|>\n<|user|>Genre: family history\nFramework voice: First-Framework voice: a member of the family telling its history from inside it, saying 'we' as readily as 'I', who keeps what the records show distinct from what the telling hands down and says which is which. Plain, warm"
+  },
+  "checks": {
+    "memoir_she_her": 0,
+    "memoir_he_him": 2,
+    "memoir_mentions_ruth_or_el_paso_or_radio": false,
+    "repeated_4gram_rate_memoir": 0.016
+  }
+}

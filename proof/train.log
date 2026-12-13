@@ -1,0 +1,14 @@
+parameters=17,308,032
+train_tokens=609,280 val_tokens=31,744 steps_per_epoch=74 total_steps=740
+initial val_loss=9.0845
+{"epoch": 1, "step": 74, "train_loss": 7.0476, "val_loss": 6.2691, "val_perplexity": 528.0, "elapsed_s": 1421}
+{"epoch": 2, "step": 148, "train_loss": 5.6898, "val_loss": 5.1736, "val_perplexity": 176.55, "elapsed_s": 2796}
+{"epoch": 3, "step": 222, "train_loss": 4.7825, "val_loss": 4.5144, "val_perplexity": 91.32, "elapsed_s": 4166}
+{"epoch": 4, "step": 296, "train_loss": 4.2052, "val_loss": 4.1421, "val_perplexity": 62.94, "elapsed_s": 5525}
+{"epoch": 5, "step": 370, "train_loss": 3.8009, "val_loss": 3.8892, "val_perplexity": 48.87, "elapsed_s": 6894}
+{"epoch": 6, "step": 444, "train_loss": 3.4996, "val_loss": 3.7217, "val_perplexity": 41.34, "elapsed_s": 8245}
+{"epoch": 7, "step": 518, "train_loss": 3.2985, "val_loss": 3.5928, "val_perplexity": 36.34, "elapsed_s": 9616}
+{"epoch": 8, "step": 592, "train_loss": 3.1014, "val_loss": 3.5064, "val_perplexity": 33.33, "elapsed_s": 10970}
+{"epoch": 9, "step": 666, "train_loss": 3.0256, "val_loss": 3.462, "val_perplexity": 31.88, "elapsed_s": 12351}
+{"epoch": 10, "step": 740, "train_loss": 2.9713, "val_loss": 3.4178, "val_perplexity": 30.5, "elapsed_s": 13716}
+TRAINING COMPLETE
